@@ -1,0 +1,49 @@
+<!-- wp:template-part {"slug":"header","area":"header"} /-->
+
+<!-- wp:group {"tagName":"main","align":"full","style":{"spacing":{"padding":{"top":"var:preset|spacing|xl","bottom":"var:preset|spacing|xxl"}}},"layout":{"type":"constrained"}} -->
+<main
+  class="wp-block-group alignfull"
+  style="
+    padding-top: var(--wp--preset--spacing--xl);
+    padding-bottom: var(--wp--preset--spacing--xxl);
+  "
+>
+  <!-- wp:group {"align":"wide","style":{"spacing":{"blockGap":"var:preset|spacing|xl"}},"layout":{"type":"constrained"}} -->
+  <div class="wp-block-group alignwide">
+    <!-- wp:query-title {"type":"search"} /-->
+
+    <!-- wp:query {"query":{"inherit":true}} -->
+    <div class="wp-block-query">
+      <!-- wp:post-template {"style":{"spacing":{"blockGap":"var:preset|spacing|xl"}}} -->
+      <!-- wp:group {"style":{"spacing":{"blockGap":"var:preset|spacing|sm"}},"layout":{"type":"constrained"}} -->
+      <div class="wp-block-group">
+        <!-- wp:post-title {"isLink":true} /-->
+
+        <!-- wp:post-date /-->
+
+        <!-- wp:post-excerpt /-->
+      </div>
+      <!-- /wp:group -->
+      <!-- /wp:post-template -->
+
+      <!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"space-between"}} -->
+      <!-- wp:query-pagination-previous /-->
+      <!-- wp:query-pagination-numbers /-->
+      <!-- wp:query-pagination-next /-->
+      <!-- /wp:query-pagination -->
+
+      <!-- wp:query-no-results -->
+      <!-- wp:paragraph -->
+      <p>検索条件に一致する記事が見つかりませんでした。</p>
+      <!-- /wp:paragraph -->
+
+      <!-- wp:search {"label":"サイト内検索","showLabel":false,"placeholder":"別のキーワードで検索","buttonText":"検索","buttonUseIcon":false} /-->
+      <!-- /wp:query-no-results -->
+    </div>
+    <!-- /wp:query -->
+  </div>
+  <!-- /wp:group -->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer"} /-->

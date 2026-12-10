@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+type: software
+title: TT5 Corporate Base
+message: "Citation information is provided below for users who wish to cite TT5 Corporate Base."
+authors:
+  - name: kawakamisekkei Inc.
+    website: https://kawakamisekkei.com/
+version: 0.8.2
+license: GPL-2.0-or-later
+repository-code: https://github.com/kawakamisekkei/tt5-corporate-base
+doi: 10.5281/zenodo.25027816
+date-released: 2026-12-10

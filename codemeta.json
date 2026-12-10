@@ -1,0 +1,38 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "TT5 Corporate Base",
+  "description": "A reusable WordPress child theme for corporate websites, using Twenty Twenty-Five as its parent theme.",
+  "softwareVersion": "0.8.2",
+  "identifier": "https://doi.org/10.5281/zenodo.25027816",
+  "license": "https://spdx.org/licenses/GPL-2.0-or-later.html",
+  "author": {
+    "@type": "Organization",
+    "name": "kawakamisekkei Inc.",
+    "url": "https://kawakamisekkei.com/"
+  },
+  "codeRepository": "https://github.com/kawakamisekkei/tt5-corporate-base",
+  "publisher": {
+    "@type": "Organization",
+    "name": "kawakamisekkei Inc.",
+    "url": "https://kawakamisekkei.com/"
+  },
+  "datePublished": "2026-12-10",
+  "programmingLanguage": [
+    "PHP",
+    "JavaScript"
+  ],
+  "runtimePlatform": "PHP 7.4 or later",
+  "softwareRequirements": [
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "WordPress",
+      "description": "WordPress 6.7 or later."
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Twenty Twenty-Five",
+      "description": "Required parent theme."
+    }
+  ]
+}

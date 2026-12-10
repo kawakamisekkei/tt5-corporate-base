@@ -1,0 +1,111 @@
+/**
+ * TT5 Corporate Base
+ * Supplemental theme styles.
+ *
+ * SPDX-FileCopyrightText: 2026 kawakamisekkei Inc.
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ *
+ * Keep design tokens and standard block styles in theme.json.
+ * Use this file only for supplemental behavior and safeguards.
+ */
+
+/**
+ * Prevent long titles, URLs, and unbroken strings
+ * from overflowing their containers.
+ */
+:where(
+	.wp-block-post-title,
+	.wp-block-site-title,
+	.wp-block-post-content,
+	.wp-block-navigation-item__content
+) {
+	overflow-wrap: anywhere;
+}
+
+/**
+ * Keep embedded media inside the content area.
+ */
+:where(.wp-block-post-content) img,
+:where(.wp-block-post-content) video,
+:where(.wp-block-post-content) iframe {
+	max-width: 100%;
+}
+
+/**
+ * Keyboard focus for form controls and navigation controls
+ * that are not fully covered by theme.json element styles.
+ */
+:where(
+	input,
+	textarea,
+	select,
+	.wp-block-navigation__responsive-container-open,
+	.wp-block-navigation__responsive-container-close
+):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+/**
+ * Keep right-aligned mobile navigation focus outlines inside the viewport.
+ */
+.wp-block-navigation__responsive-container.is-menu-open
+.wp-block-navigation.items-justified-right
+.wp-block-navigation-item__content {
+	position: relative;
+	inset-inline-end: 6px;
+}
+
+/**
+ * Switch the header navigation to its overlay menu
+ * before the site title and navigation begin to wrap.
+ */
+@media (max-width: 1365px) {
+	header.wp-block-template-part
+	.wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+		display: none;
+	}
+
+	header.wp-block-template-part
+	.wp-block-navigation__responsive-container-open:not(.always-shown) {
+		display: flex;
+	}
+
+	header.wp-block-template-part
+	.wp-block-navigation__responsive-container.is-menu-open
+	.wp-block-navigation__responsive-container-content {
+		align-items: flex-start;
+		box-sizing: border-box;
+		padding-inline: var(--wp--preset--spacing--md);
+		width: 100%;
+	}
+
+	header.wp-block-template-part
+	.wp-block-navigation__responsive-container.is-menu-open
+	.wp-block-navigation__container,
+	header.wp-block-template-part
+	.wp-block-navigation__responsive-container.is-menu-open
+	.wp-block-page-list {
+		align-items: flex-start;
+		justify-content: flex-start;
+		width: 100%;
+	}
+
+	header.wp-block-template-part
+	.wp-block-navigation__responsive-container.is-menu-open
+	.wp-block-navigation-item__content {
+		inset-inline-end: 0;
+	}
+}
+
+/**
+ * Add extra spacing before top-level H2 headings in post content.
+ */
+.wp-block-post-content > h2.wp-block-heading:not(:first-of-type) {
+  margin-block-start: var(--wp--preset--spacing--xxl);
+}
+
+/* Default post title size inside Query Loop. */
+.wp-block-query .wp-block-post-title:not([class*="-font-size"]) {
+  font-size: var(--wp--preset--font-size--x-large);
+}
